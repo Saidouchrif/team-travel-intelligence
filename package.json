@@ -1,0 +1,48 @@
+{
+  "name": "team-travel-intelligence",
+  "version": "1.0.0",
+  "description": "Smart travel and logistics platform for sports teams, centralizing accommodation, transportation, sports facilities, trip scheduling and budget management.",
+  "scripts": {
+    "test": "playwright test",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Saidouchrif/team-travel-intelligence.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Saidouchrif/team-travel-intelligence/issues"
+  },
+  "homepage": "https://github.com/Saidouchrif/team-travel-intelligence#readme",
+  "private": true,
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "i18next": "^27.2.17",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-i18next": "^18.0.5",
+    "react-is": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "recharts": "^3.11.3",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.79.0",
+    "vite": "^8.4.6"
+  }
+}
