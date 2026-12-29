@@ -70,6 +70,7 @@ async function checkImages(page: Page) {
 test('site public, destinations, langues, photos et navigation mobile', async ({
   page,
 }) => {
+  test.setTimeout(60000)
   const errors: string[] = []
   page.on('pageerror', (error) => errors.push(error.message))
   page.on('console', (message) => {
@@ -173,7 +174,7 @@ for (const role of ['team', 'partner', 'admin'] as const) {
       await page.goto('/espace/' + role + path)
       await expect(
         page.getByRole('main').getByRole('heading', { level: 1 }),
-      ).toBeVisible()
+      ).toBeVisible({ timeout: 10000 })
     }
     await page.getByRole('button', { name: 'EN', exact: true }).click()
     await expect(

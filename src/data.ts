@@ -191,6 +191,20 @@ export function shift(date: string, days: number) {
   return value.toISOString().slice(0, 10)
 }
 export const photo = (id: string) => '/photos/' + id + '.jpg'
+export function defaultServicePhoto(category: Category, type?: string): string {
+  if (type === 'minibus') return photo('minibus')
+  if (type === 'airport') return photo('airport')
+  if (type === 'equipment') return photo('equipment')
+  if (type === 'pool') return photo('pool')
+  if (type === 'gym') return photo('gym')
+  if (type === 'center') return photo('center')
+  if (type === 'catering') return photo('catering')
+  if (type === 'wellness') return photo('wellness')
+  if (category === 'lodging') return photo('hotel')
+  if (category === 'transport') return photo('bus')
+  if (category === 'venues') return photo('rabatstadium')
+  return photo('catering')
+}
 export const tripName = (trip: Trip, en: boolean) =>
   en && trip.english ? trip.english : trip.name
 
@@ -387,7 +401,7 @@ export function seed(): Database {
       40,
       1100,
       8,
-      'bus',
+      'equipment',
       ['Transport de matériel de démonstration.', 'Demo equipment transport.'],
     ),
     service(
@@ -399,7 +413,7 @@ export function seed(): Database {
       35,
       2400,
       5,
-      'agadir',
+      'gym',
       [
         'Salle fictive pour la préparation physique.',
         'Fictional conditioning facility.',

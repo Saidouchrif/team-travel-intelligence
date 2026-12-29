@@ -5,14 +5,33 @@ import {
   useState,
   type ReactNode,
 } from 'react'
-import { seed, type Account, type Database } from './data'
+import {
+  defaultServicePhoto,
+  seed,
+  type Account,
+  type Database,
+} from './data'
 
 const dbKey = 'tti.database.v1'
 const sessionKey = 'tti.session'
 function readDB(): Database {
   try {
     const value = localStorage.getItem(dbKey)
-    if (value) return JSON.parse(value) as Database
+    if (value) {
+      const parsed = JSON.parse(value) as Database
+      const seeded = new Map(seed().services.map((s) => [s.id, s.image]))
+      let changed = false
+      parsed.services = parsed.services.map((s) => {
+        if (s.image) return s
+        changed = true
+        return {
+          ...s,
+          image: seeded.get(s.id) || defaultServicePhoto(s.category, s.type),
+        }
+      })
+      if (changed) localStorage.setItem(dbKey, JSON.stringify(parsed))
+      return parsed
+    }
   } catch {
     /* Recreate the demo if stored JSON is damaged. */
   }

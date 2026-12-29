@@ -9,6 +9,7 @@ import {
 } from 'lucide-react'
 import { Link, useSearchParams } from 'react-router-dom'
 import {
+  defaultServicePhoto,
   notice,
   serviceFits,
   serviceTypes,
@@ -267,6 +268,15 @@ export function Catalog({
       )}
       {panel?.mode === 'detail' && current && (
         <Dialog title={current.name} close={() => setPanel(undefined)}>
+          <div className="detail-photo">
+            <Photo
+              src={
+                current.image ||
+                defaultServicePhoto(current.category, current.type)
+              }
+              alt={current.name}
+            />
+          </div>
           <p>{en && current.english ? current.english : current.notes}</p>
           <dl className="facts">
             <dt>{t('capacity')}</dt>

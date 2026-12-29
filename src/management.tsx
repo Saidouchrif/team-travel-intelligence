@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Check, ShieldCheck, X } from 'lucide-react'
 import {
   categories,
+  defaultServicePhoto,
   notice,
   serviceTypes,
   sports,
@@ -542,7 +543,7 @@ export function ServiceManagement({ admin = false }: { admin?: boolean }) {
             until,
             notes: val(data, 'notes'),
             english: val(data, 'english'),
-            image: s?.image ?? '',
+            image: s?.image || defaultServicePhoto(category, type),
           }),
         }))
       }}
