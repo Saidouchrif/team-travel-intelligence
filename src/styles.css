@@ -6,12 +6,12 @@
   background: #f8f9f6;
   font-synthesis: none;
   line-height: 1.5;
-  --ink: #132824;
-  --muted: #576961;
-  --line: #dce5dd;
-  --green: #186047;
+  --ink: #0c2032;
+  --muted: #51646c;
+  --line: #dbe4e0;
+  --green: #059669;
   --lime: #d5f66d;
-  --dark: #112b38;
+  --dark: #0c2032;
   --white: #fff;
 }
 * {
@@ -105,33 +105,15 @@ p {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
   width: max-content;
   flex: none;
-  font-weight: 850;
-  font-size: 29px;
-  line-height: 0.9;
-  letter-spacing: -0.08em;
 }
-.brand-symbol {
-  width: 39px;
-  height: 39px;
-  display: grid;
-  place-items: center;
-  border-radius: 11px;
-  background: var(--dark);
-  color: var(--lime);
-}
-.brand-dot {
-  color: #398259;
-}
-.brand small {
-  font-size: 7px;
-  letter-spacing: 0.095em;
-  font-weight: 800;
+.brand-logo {
   display: block;
-  margin-top: 6px;
-  white-space: nowrap;
+  height: 40px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
 }
 .public-nav,
 .nav-actions {
@@ -1448,19 +1430,8 @@ tr:last-child td {
   .public-link svg {
     display: none;
   }
-  .brand {
-    font-size: 24px;
-    gap: 6px;
-  }
-  .brand-symbol {
-    width: 32px;
-    height: 32px;
-  }
-  .brand-symbol svg {
-    width: 20px;
-  }
-  .brand small {
-    font-size: 5.5px;
+  .brand-logo {
+    height: 28px;
   }
   .hero-inner {
     min-height: 505px;
@@ -1568,6 +1539,18 @@ tr:last-child td {
   }
   .work-account strong {
     font-size: 0.75rem;
+  }
+}
+@media (max-width: 380px) {
+  .brand-logo {
+    height: 23px;
+  }
+  .nav-shell {
+    gap: 8px;
+  }
+  .nav-cta {
+    padding: 5px 7px;
+    font-size: 0.72rem;
   }
 }
 @media (prefers-reduced-motion: reduce) {

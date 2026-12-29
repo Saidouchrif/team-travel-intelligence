@@ -307,7 +307,7 @@ export function seed(): Database {
       60,
       4500,
       3,
-      '',
+      'catering',
       [
         'Prestataire fictif. Menus d’équipe et paniers repas.',
         'Fictional provider. Team menus and packed meals.',
@@ -322,7 +322,7 @@ export function seed(): Database {
       30,
       2700,
       5,
-      '',
+      'wellness',
       ['Séance de récupération pour le groupe.', 'Group recovery session.'],
     ),
     service(
@@ -360,7 +360,7 @@ export function seed(): Database {
       18,
       1800,
       6,
-      '',
+      'minibus',
       ['Navette de groupe de démonstration.', 'Demo group shuttle.'],
     ),
     service(
@@ -372,7 +372,7 @@ export function seed(): Database {
       40,
       2400,
       12,
-      '',
+      'airport',
       [
         'Transfert simulé depuis l’aéroport de Tanger.',
         'Simulated transfer from Tangier airport.',
@@ -387,7 +387,7 @@ export function seed(): Database {
       40,
       1100,
       8,
-      '',
+      'bus',
       ['Transport de matériel de démonstration.', 'Demo equipment transport.'],
     ),
     service(
@@ -399,7 +399,7 @@ export function seed(): Database {
       35,
       2400,
       5,
-      '',
+      'agadir',
       [
         'Salle fictive pour la préparation physique.',
         'Fictional conditioning facility.',
@@ -414,7 +414,7 @@ export function seed(): Database {
       32,
       1800,
       4,
-      '',
+      'pool',
       [
         'Bassin fictif pour les séances collectives.',
         'Fictional pool for group sessions.',
@@ -430,7 +430,7 @@ export function seed(): Database {
       50,
       4800,
       6,
-      '',
+      'center',
       ['Centre de préparation fictif.', 'Fictional performance centre.'],
     ),
     service(
@@ -442,7 +442,7 @@ export function seed(): Database {
       80,
       1400,
       5,
-      '',
+      'rabatstadium',
       ['Dispositif d’accueil fictif.', 'Fictional event security.'],
     ),
     service(
@@ -454,7 +454,7 @@ export function seed(): Database {
       45,
       900,
       6,
-      '',
+      'hotel',
       ['Lavage des tenues et serviettes.', 'Kit and towel laundering.'],
     ),
     service(
@@ -466,7 +466,7 @@ export function seed(): Database {
       80,
       1800,
       2,
-      '',
+      'kasr',
       [
         'Coordination du séjour en démonstration.',
         'Demo on-site coordination.',
@@ -530,7 +530,7 @@ export function seed(): Database {
       50,
       4200,
       4,
-      '',
+      'catering',
       [
         'Prestataire fictif. Menus hyperprotéinés et hydratation de compétition.',
         'Fictional provider. High-protein menus and competition hydration.',
@@ -547,7 +547,7 @@ export function seed(): Database {
       28,
       3100,
       4,
-      '',
+      'wellness',
       [
         'Prestataire fictif. Bains froids, kinésithérapie et récupération musculaire.',
         'Fictional provider. Ice baths, physiotherapy and muscle recovery.',

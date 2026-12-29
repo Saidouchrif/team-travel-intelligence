@@ -12,7 +12,6 @@ import {
   BedDouble,
   BusFront,
   CircleHelp,
-  Compass,
   ImageOff,
   MapPin,
   X,
@@ -28,16 +27,14 @@ export const serviceIcons = {
   venues: Activity,
   extras: CircleHelp,
 }
-export function Brand() {
+export function Brand({ light = false }: { light?: boolean }) {
   return (
     <Link to="/" className="brand" aria-label="Team Travel Intelligence">
-      <span className="brand-symbol">
-        <Compass size={24} strokeWidth={2.5} />
-      </span>
-      <span>
-        TTI<span className="brand-dot">.</span>
-        <small>TEAM TRAVEL INTELLIGENCE</small>
-      </span>
+      <img
+        src={light ? '/logo-tti-light.png' : '/logo-tti.png'}
+        alt="Team Travel Intelligence"
+        className="brand-logo"
+      />
     </Link>
   )
 }

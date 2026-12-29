@@ -65,6 +65,7 @@ async function checkImages(page: Page) {
       .toBeGreaterThan(0)
   }
   await expect(page.locator('main img')).toHaveCount(await images.count())
+  await expect(page.locator('main .photo-fallback')).toHaveCount(0)
 }
 test('site public, destinations, langues, photos et navigation mobile', async ({
   page,
@@ -152,6 +153,10 @@ test('site public, destinations, langues, photos et navigation mobile', async ({
   expect(
     await page.evaluate(() => document.documentElement.scrollWidth),
   ).toBeLessThanOrEqual(768)
+  await page.setViewportSize({ width: 320, height: 640 })
+  expect(
+    await page.evaluate(() => document.documentElement.scrollWidth),
+  ).toBeLessThanOrEqual(320)
   expect(errors).toEqual([])
 })
 for (const role of ['team', 'partner', 'admin'] as const) {

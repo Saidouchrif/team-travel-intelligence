@@ -100,7 +100,7 @@ function PublicLayout() {
         <div className="shell">
           <div className="footer-grid">
             <div>
-              <Brand />
+              <Brand light />
               <p>
                 {tr(
                   'La logistique des déplacements sportifs au Maroc.',
@@ -219,7 +219,7 @@ function WorkspaceLayout({ role }: { role: Role }) {
         id="workspace-nav"
         className={period === location.pathname ? 'sidebar open' : 'sidebar'}
       >
-        <Brand />
+        <Brand light />
         <div className="sidebar-caption">{t(role)}</div>
         <nav aria-label={tr('Espace de travail', 'Workspace')}>
           {menu.map(({ label, path, icon: Icon }) => (

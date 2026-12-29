@@ -28,6 +28,20 @@ const credits = [
   ],
   ['Sidi Youssef Ben Ali Stadium 2007-08-01.jpg', 'Patrice, Teofilo', 'by/2.0'],
   ['Prince Moulay Abdellah Stadium, 2025.jpg', 'Reda Benkhadra', 'by-sa/4.0'],
+  ['Asian buffet at restaurant Kung Food Panda.jpg', 'JIP', 'by-sa/4.0'],
+  ['Agárdi Spa- és Thermal Bath, 2017 Gárdony.jpg', 'Globetrotter19', 'by-sa/3.0'],
+  ['Girl with swimming board.jpg', 'Tommy Wong', 'by/2.0'],
+  ['2018 Mercedes-Benz Sprinter 314 CDi 2.1 Front.jpg', 'Vauxford', 'by-sa/4.0'],
+  [
+    'Children on the Bedok Stadium running track, Singapore - 20110501-01.jpg',
+    'Wikimedia Commons',
+    'by-sa/2.0',
+  ],
+  [
+    'Aeroport Marrakech Menara 86DSC 0590 (43693014872).jpg',
+    'János Korom Dr.',
+    'by-sa/2.0',
+  ],
 ]
 export const mediaCredits = credits.map(([file, author, licence]) => ({
   file,
